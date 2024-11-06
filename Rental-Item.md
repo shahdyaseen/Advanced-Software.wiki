@@ -1,20 +1,20 @@
-# Overview
+##  Overview
 
 
-# Models
+##  Models
 
 
-## items:
+### items:
 * **Attributes**
 * `id` unique identifier.
 * `user_id,category_id,title,quantity,description,pricePerDay,imageUrl,availability_status,created_at,updated_at`
 
-## rentals:
+###  rentals:
 * **Attributes**
 * `id` unique identifier.
 * `item_id,renter_id,start_date,end_date,total_price,status,created_at,updated_at,Note`
 
-# Repositories
+##  Repositories
 * `RentalRepository`
 Provides CRUD operations for Rental.
 
@@ -22,14 +22,14 @@ Provides CRUD operations for Rental.
 * `ItemRepository`
 Provides CRUD operations for Item.
 
-# Services
-## RentalService
+##  Services
+###  RentalService
 **Methods:**
 * `confirmRental`
 * `rejectRental`
 
 
-## ItemServiceImpl
+###  ItemServiceImpl
 **Methods:**
 * `getAllItems`
 * `getItemById`
@@ -40,8 +40,8 @@ Provides CRUD operations for Item.
 * `hasItemsForCategory`
 * `deleteItemsByCategory`
 
-# Controllers
-## RentalController
+##  Controllers
+### RentalController
 * Endpoints
  * **POST**`/rentals/{rentalId}/confirm`: Retrieves all materials or materials by type.
  * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
