@@ -29,12 +29,12 @@ A layered architecture works exceptionally well with Spring Boot, as it aligns w
 ## File Structure
 ![06fe4937-0d3b-476a-9d7b-c20503445d6b](https://github.com/user-attachments/assets/cb6facb3-f08d-4636-9a76-dc89b19f9af6)
 
-1. **Root Directory:**
+ **Root Directory:**
 * `pom.xml`: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
 *  .`gitignore`: Specifies files and directories that should be ignored by Git.
 * `README.md`: An overview and instructions for the project.
 * `.idea`, `.mvn`, `mvnw`, `mvnw.cmd`: These files are associated with the IDE (IntelliJ IDEA) and Maven wrapper for project configuration.
-1. **src/main/java/com/example/Rental:**
+  **src/main/java/com/example/Rental:**
 * controllers: Contains the REST controllers that are responsible for managing incoming requests and responses.
 * DTO: Contains Data Transfer Objects used for transferring data between layers of the application.
 * exceptions: Contains custom exception handling classes.
@@ -43,3 +43,13 @@ A layered architecture works exceptionally well with Spring Boot, as it aligns w
 * security.config: Contains configuration classes for security .
 * services: Contains service classes that are responsible for the business logic.
 * RentalApplication: Contains the main entry point for the Spring Boot application.
+
+**src/main/resources:**
+* `application.properties`: Configuration file for the Spring Boot application, including database connections, server settings, RabbitMQ setup and other properties.
+ **target**: This directory is used by Maven to store compiled bytecode and build artifacts.
+
+This structure ensures a clear separation of concerns, making the project modular, maintainable, and scalable. Each directory has a specific role, aligning with Java and Spring Boot development best practices, and is further divided into subdirectories for each feature of the application, promoting better organization and easier management of the codebase.
+## API Documentation
+The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+## Demo
+Click on the following link to watch the demo video [🚀 View Demo].
