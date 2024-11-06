@@ -1,1 +1,1 @@
-footer
+For more detailed information, please explore the other sections of our wiki. Thank you for contributing to GreenThumb and helping us promote sustainable urban gardening practices!
