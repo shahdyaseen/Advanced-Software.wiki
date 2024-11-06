@@ -14,5 +14,29 @@
 * `id` unique identifier.
 * `item_id,renter_id,start_date,end_date,total_price,status,created_at,updated_at,Note`
 
+# Repositories
+* `RentalRepository`
+Provides CRUD operations for Rental.
 
+
+* `ItemRepository`
+Provides CRUD operations for Item.
+
+# Services
+## RentalService
+**Methods:**
+* `confirmRental`
+* `rejectRental`
+
+
+## ItemServiceImpl
+**Methods:**
+* `getAllItems`
+* `getItemById`
+* `saveItem`
+* `deleteItem`
+* `updateItem`
+* `searchItemsByTitle`
+* `hasItemsForCategory`
+* `deleteItemsByCategory`
 
