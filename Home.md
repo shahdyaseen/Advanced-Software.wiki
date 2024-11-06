@@ -1,2 +1,9 @@
 # Welcome to RentItOut Project wiki!
+# Overview
+ The Project involves creating a RESTful API backend for RentItOut, a peer-to-peer rental platform that allows users to rent out everyday items. The goal is to facilitate a circular economy, encouraging the sharing of items that are used infrequently, such as tools, sports equipment, electronics, and party supplies. This project focuses on developing a robust backend, by using Spring Boot in programming language and framework .
 
+# Core Features
+1.Item Listings for Rent: Users can list items across various categories like tools, gear, and electronics, enabling others to rent items for short-term use.
+2.Rental Management and Pricing: The platform will manage rental periods, pricing structures, and other rental-related logistics, providing flexibility for both item owners and renters.
+3.User Experience and Recommendations: The platform aims to deliver an engaging and intuitive user experience, potentially with personalized recommendations.
+4.Authentication:Using JSON Web Tokens (JWT) and OAuth2 for more complex cases, by supporting third-party login (Google).
