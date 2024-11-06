@@ -40,3 +40,8 @@ Provides CRUD operations for Item.
 * `hasItemsForCategory`
 * `deleteItemsByCategory`
 
+# Controllers
+## RentalController
+* Endpoints
+ * **POST**`/rentals/{rentalId}/confirm`: Retrieves all materials or materials by type.
+ * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
