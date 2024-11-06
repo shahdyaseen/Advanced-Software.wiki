@@ -1,47 +1,43 @@
-#  Overview
+##  Overview
 
 
-# Models
+##  Models
 
 
-## deliveries:
+### deliveries:
 * **Attributes**
 * `id` unique identifier.
-* `user_id,category_id,title,quantity,description,pricePerDay,imageUrl,availability_status,created_at,updated_at`
+* `rental_id,delivery_address,delivery_date,delivery_status,delivery_fee,estimated_delivery_time`
 
-## rentals:
+###  delivery_reviews:
 * **Attributes**
 * `id` unique identifier.
-* `item_id,renter_id,start_date,end_date,total_price,status,created_at,updated_at,Note`
+* `delivery_id,rating,comment,createdAt`
 
-# Repositories
-* `RentalRepository`
-Provides CRUD operations for Rental.
+##  Repositories
+* `DeliveryRepository`
+Provides CRUD operations for Delivery.
 
 
-* `ItemRepository`
-Provides CRUD operations for Item.
+* `DeliveryReviewRepository`
+Provides CRUD operations for Delivery Review.
 
-# Services
-## RentalService
+##  Services
+###  DeliveryService
 **Methods:**
-* `confirmRental`
-* `rejectRental`
+* `createDelivery`
+* `updateDeliveryStatus`
+* `getDeliveriesByRental`
 
 
-## ItemServiceImpl
-**Methods:**
-* `getAllItems`
-* `getItemById`
-* `saveItem`
-* `deleteItem`
-* `updateItem`
-* `searchItemsByTitle`
-* `hasItemsForCategory`
-* `deleteItemsByCategory`
-
-# Controllers
-## RentalController
+##  Controllers
+### DeliveryController
 * Endpoints
- * **POST**`/rentals/{rentalId}/confirm`: Retrieves all materials or materials by type.
+ * **POST**`/rental/{rentalId}`: Retrieves all materials or materials by type.
+ * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
+
+
+### DeliveryReviewController
+* Endpoints
+ * **POST**`/rental/{rentalId}`: Retrieves all materials or materials by type.
  * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
