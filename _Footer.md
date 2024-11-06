@@ -1,1 +1,2 @@
 # Overview
+The Project involves creating a RESTful API backend for RentItOut, a peer-to-peer rental platform that allows users to rent out everyday items. The goal is to facilitate a circular economy, encouraging the sharing of items that are used infrequently, such as tools, sports equipment, electronics, and party supplies. This project focuses on developing a robust backend, by using Spring Boot in programming language and framework .
