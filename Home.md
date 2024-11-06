@@ -27,8 +27,19 @@ The Spring Boot framework streamlines development and accelerates deployment by 
 
 A layered architecture works exceptionally well with Spring Boot, as it aligns with the framework’s emphasis on separation of concerns. This structure divides the application into well-defined layers such as controllers, services, repositories, and models—each handling a specific role. By leveraging Spring Boot's strengths in dependency injection and auto-configuration, a layered approach encourages cleaner, more organized code. Additionally, this architecture supports scalability and testability, as each layer can be independently developed, tested, and optimized. This modular setup is especially advantageous for projects where different teams might work on various parts of the application, ensuring streamlined collaboration and ease of maintenance.
 ## File Structure
+![06fe4937-0d3b-476a-9d7b-c20503445d6b](https://github.com/user-attachments/assets/cb6facb3-f08d-4636-9a76-dc89b19f9af6)
+
 1. **Root Directory:**
 * `pom.xml`: The Maven Project Object Model file, which includes project dependencies, plugins, and build configurations.
 *  .`gitignore`: Specifies files and directories that should be ignored by Git.
 * `README.md`: An overview and instructions for the project.
 * `.idea`, `.mvn`, `mvnw`, `mvnw.cmd`: These files are associated with the IDE (IntelliJ IDEA) and Maven wrapper for project configuration.
+1. **src/main/java/com/example/Rental:**
+* controllers: Contains the REST controllers that are responsible for managing incoming requests and responses.
+* DTO: Contains Data Transfer Objects used for transferring data between layers of the application.
+* exceptions: Contains custom exception handling classes.
+* models: Contains Entity classes representing the data model.
+* repositories: Contains Interfaces that are extending Spring Data JPA repositories, used for data access operations.
+* security.config: Contains configuration classes for security .
+* services: Contains service classes that are responsible for the business logic.
+* RentalApplication: Contains the main entry point for the Spring Boot application.
