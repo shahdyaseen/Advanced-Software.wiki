@@ -7,3 +7,12 @@
 1. Rental Management and Pricing: The platform will manage rental periods, pricing structures, and other rental-related logistics, providing flexibility for both item owners and renters.
 1. User Experience and Recommendations: The platform aims to deliver an engaging and intuitive user experience, potentially with personalized recommendations.
 1. Authentication:Using JSON Web Tokens (JWT) and OAuth2 for more complex cases, by supporting third-party login (Google).
+1. Logistics: Delivery and Pickup: Brainstorm logistics options, including in-person pickups 
+or delivery services. Consider how a location-based system (like maps) could help 
+facilitate item exchanges.
+
+# Additional Features
+1. User Privacy and Data Security: by encoding passwords for privacy and security  to 
+protect users' data.
+1. Error Handling and Logging: by implementing error handling and logging to help 
+with debugging and troubleshooting. 
