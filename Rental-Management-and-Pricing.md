@@ -6,50 +6,40 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 
 # Implementation
 ## Models Layer:
-###Enums:
+### User:
+Represents users in the system
 
-* '''User:''' 
- [[userId]]
- [[name]]
- [[email]]
- [[balance]]
- [[role]]
- [[password]]
-* '''Item:''' 
- [[id]]
- [[title]]
- [[description]]
- [quantity]]
- [[pricePerDay]]
- [[availabilityStatus]]
- [[category]]
-* '''Rental:''' 
- [[id]]
- [[item]]
- [[renter]]
- [[startDate]]
- [[endDate]]
- [[totalPrice]]
- [[status]]
-* '''Commission:''' 
-* '''Payment:''' 
- [[id]
- [[rental]] 
- [[amount]]
- [[paymentMethod]]
- [[status]]
- [[transactionId]]  
- [[deliveryFee]]
-* '''Shopping Cart:''' 
- [[id]]
- [[user]]
- [[item]]
- [[quantity]]
- [[startDate]]
- [[endDate]]
- [[priceAtAddition]]
-
-
+* `userid` unique identifier. 
+* 'name', 'email', 'balance', 'role'
+* 'password'
+.Includes validation annotations to enforce security and data integrity (e.g., password strength, email format).
+### Item:
+Represents items available for rent
+* `id` unique identifier.
+* 'title', 'description', 'quantity', 'pricePerDay', 'availabilityStatus', and 'category'.
+### Rental:
+Represents a rental transaction 
+* `id` unique identifier.
+* 'item' forigen key
+* 'renter' forigen key
+* 'startDate', 'endDate', 'totalPrice'
+* 'status' Enumeration (e.g., PENDING, CONFIRMED).
+Commission:
+Used to track the commission earned from rental transactions. 
+* `id` unique identifier.
+* 'rentel' forigen key
+* 'amount', 'timestamps'.
+Payment:
+Captures payment details  
+* `id` unique identifier.
+* 'rentel' forigen key
+* 'amount', 'paymentMethod', 'status', 'transactionId', 'deliveryFee'.
+ShoppingCart:
+Represents a user's cart and includes fields
+* `id` unique identifier.
+* 'user' forigen key
+* 'item' forigen key
+* 'quantity', 'startDate', 'endDate', 'priceAtAddition'.
 
 
 ###Enums:
