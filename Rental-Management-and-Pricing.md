@@ -60,18 +60,29 @@ Used to indicate if an item is
 Represents user roles within the system
 * `ADMIN`, `USER`.
 
+
+
 ## Controller Layer
-RentalController:
+
+### RentalController
 Handles endpoints for confirming or rejecting rental requests.
-Provides endpoints such as /rentals/{rentalId}/confirm for confirming rentals and /rentals/{rentalId}/reject for rejecting them with optional notes.
-CommissionController:
+`/rentals/{rentalId}/confirm` for confirming rentals and `/rentals/{rentalId}/reject` for rejecting them with optional notes.
+![image](https://github.com/user-attachments/assets/18118b43-ba0a-4c7d-87d0-c15d130001dc)
+
+### CommissionController
 Manages requests related to commissions, including retrieving all commissions and calculating the total commission amount.
-PaymentController:
+
+### PaymentController:
 Processes payments and manages payment statuses, supporting multiple payment methods through dedicated services.
-ShoppingCartController:
+`/payments/process`, `/payments/status/{transactionId}`, `/payments/partial`
+![image](https://github.com/user-attachments/assets/ebcaadf9-817b-416a-9adf-6c5af4251f67)
+
+### ShoppingCartController
 Facilitates adding items to a user's cart, updating cart items, and removing them.
-FinancialReportController:
+`/ShoppingCart/item`, `/ShoppingCart/{userId}/{categoryId}`,....
+### FinancialReportController:
 Provides endpoints for generating financial reports within a specified date range.
+`/reports/financial`
 
 
 ## Service Layer
