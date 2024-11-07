@@ -7,25 +7,25 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 # Implementation
 ## Models Layer:
 > **_ ### Entities:_**
-### User:
+### User
 Represents users in the system
 
 * `userid` unique identifier. 
 * `name`, `email`, `balance`, `role`
 * `password` 
 Includes validation annotations to enforce security and data integrity (e.g., password strength, email format).
-### Item:
+### Item
 Represents items available for rent
 * `id` unique identifier.
 * `title`, `description`, `quantity`, `pricePerDay`, `availabilityStatus`, and `category`.
-### Rental:
+### Rental
 Represents a rental transaction 
 * `id` unique identifier.
 * `item` forigen key
 * `renter forigen key
 * `startDate`, `endDate`, `totalPrice`
 * `status` Enumeration (e.g., PENDING, CONFIRMED).
-### Commission:
+### Commission
 Used to track the commission earned from rental transactions. 
 * `id` unique identifier.
 * `rentel` forigen key
@@ -35,7 +35,7 @@ Captures payment details
 * `id` unique identifier.
 * `rentel` forigen key
 * `amount`, `paymentMethod`, `status`, `transactionId`, `deliveryFee`.
-### ShoppingCart:
+### ShoppingCart
 Represents a user's cart and includes fields
 * `id` unique identifier.
 * `user` forigen key
@@ -44,19 +44,19 @@ Represents a user's cart and includes fields
 
 
 > **_ ### Enumes:_**
-### RentalStatus:
+### RentalStatus
 Defines possible states of a rental 
  `PENDING`, `CONFIRMED`, `COMPLETED`, `REJECTED`
-### PaymentMethod:
+### PaymentMethod
 Enumerates available payment methods 
 * `CREDIT_CARD`, `PAYPAL`, `STRIPE`, `BANK_TRANSFER`.
-### PaymentStatus:
+### PaymentStatus
 Indicates the status of a payment 
 * `PENDING`, `COMPLETED`, `PARTIALLY_PAID`
-### AvailabilityStatus:
+### AvailabilityStatus
 Used to indicate if an item is
 * `AVAILABLE`, `UNAVAILABLE`, or `RESERVED`.
-### Role:
+### Role
 Represents user roles within the system
 * `ADMIN`, `USER`.
 
