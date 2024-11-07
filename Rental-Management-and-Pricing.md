@@ -6,7 +6,9 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 
 # Implementation
 ## Models Layer:
-**_ ### Entities:_**
+### Entities
+***
+:
 #### User
 Represents users in the system
 
