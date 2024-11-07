@@ -51,5 +51,8 @@ A layered architecture works exceptionally well with Spring Boot, as it aligns w
 This structure ensures a clear separation of concerns, making the project modular, maintainable, and scalable. Each directory has a specific role, aligning with Java and Spring Boot development best practices, and is further divided into subdirectories for each feature of the application, promoting better organization and easier management of the codebase.
 ## API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+## UML Diagram
+![](https://drive.google.com/file/d/1mvGoqts8cGgFuxZQr7kDZsZ18vs58n6f/view)
+
 ## Demo
 Click on the following link to watch the demo video [🚀 View Demo].
