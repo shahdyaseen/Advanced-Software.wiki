@@ -63,5 +63,13 @@ Provides CRUD operations for Insurance Policy.
 
 ### DeliveryReviewController
 * Endpoints
- * **POST**`/rental/{rentalId}`: Retrieves all materials or materials by type.
- * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
+ * **POST**`/api/policies/USER/createPolicy`: Creates a new Policy.
+ * **Get**`/api/policies/ADMIN/getAllPolicies`: get all Policies .
+ * **PUT**`/api/policies/ADMIN/getPolicyById/{id}`: get Policie by Id.
+ * **Get**`/api/policies/COMPANY/{id}/status`: update Policy Status.
+ * **Get**`/api/policies/COMPANY/deletePolicy/{id}`: delete Policy by Id.
+ * **Get**`/api/policies/USER/{id}/updateDetails`: update Policy Details.
+ * **Get**`/api/policies/ADMIN/findByStatus`: find Policies by Status for ADMIN.
+ * **Put**`/api/policies/COMPANY/findByStatus`: find Policies by Status for COMPANY.
+ * **Put**`/api/policies/COMPANY/{id}/updateCoverageAmount`: update Coverage Amount by COMPANY.
+
