@@ -95,3 +95,7 @@ public Item addTagsToItem(Long itemId, Set<String> tagNames) {
     item.setTags(tags);
     return itemRepository.save(item);
 }
+
+# Error Handling
+* Custom exceptions such as `TagNotFoundException` and `ItemNotFoundException` ensure appropriate error handling when interacting with tags and items.
+
