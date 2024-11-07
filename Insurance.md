@@ -23,12 +23,30 @@ Provides CRUD operations for Insurance Claim.
 Provides CRUD operations for Insurance Policy.
 
 ##  Services
-###  DeliveryService
+###  InsuranceClaimService
 **Methods:**
-* `createDelivery`
-* `updateDeliveryStatus`
-* `getDeliveriesByRental`
+* `createClaim`
+* `getAllClaims`
+* `getClaimById`
+* `updateClaimStatus`
+* `updateClaimDescription`
+* `REJECTEDClaim`
+* `getClaimsByUser`
+* `getClaimsByStatus`
+* `getTotalClaimedAmount`
 
+
+
+###  InsurancePolicyService
+**Methods:**
+* `createPolicy`
+* `getAllPolicies`
+* `getPolicyById`
+* `updatePolicyStatus`
+* `deletePolicy`
+* `updatePolicyDetails`
+* `findPoliciesByStatus`
+* `updateCoverageAmount`
 
 ##  Controllers
 ### DeliveryController
