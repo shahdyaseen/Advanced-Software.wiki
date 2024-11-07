@@ -7,8 +7,7 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 # Implementation
 ## Models Layer:
 ### Entities
-***
-:
+
 #### User
 Represents users in the system
 
@@ -45,7 +44,7 @@ Represents a user's cart and includes fields
 * `quantity`, `startDate`, `endDate`, `priceAtAddition`.
 
 
-**_ ### Enumes:_**
+### Enumes
 #### RentalStatus
 Defines possible states of a rental 
  `PENDING`, `CONFIRMED`, `COMPLETED`, `REJECTED`
