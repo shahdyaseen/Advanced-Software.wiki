@@ -49,10 +49,16 @@ Provides CRUD operations for Insurance Policy.
 * `updateCoverageAmount`
 
 ##  Controllers
-### DeliveryController
+### InsuranceClaimController
 * Endpoints
- * **POST**`/rental/{rentalId}`: Retrieves all materials or materials by type.
- * **POST** `/rentals/{rentalId}/reject`: Creates a new material.
+ * **POST**`/api/claims/USER/createClaim`: Creates a new Claim.
+ * **PUT**`/api/claims/USER/{id}/updateDescription`: update Description of claim.
+ * **PUT**`/api/claims/COMPANY/{id}/REJECTED`: REJECT the claim.
+ * **Get**`/api/claims/USER/{id}`: get Claims By Id of user.
+ * **Get**`/api/claims/ADMIN/status`: get Claims By Status for ADMIN.
+ * **Get**`/api/claims/ADMIN/getAllClaims`: get All Claims in the system.
+ * **Get**`/api/claims/COMPANY/totalClaimedAmount`: get the total Claimed Amount in the system.
+ * **Put**`/api/claims/COMPANY/{id}/status`: update Claim Status by Id.
 
 
 ### DeliveryReviewController
