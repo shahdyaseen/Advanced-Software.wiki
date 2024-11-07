@@ -52,7 +52,7 @@ This structure ensures a clear separation of concerns, making the project modula
 ## API Documentation
 The API is fully documented using Postman. You can access the API documentation by navigating to [API documentation] once the backend is running. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 ## UML Diagram
-![](https://drive.google.com/file/d/1mvGoqts8cGgFuxZQr7kDZsZ18vs58n6f/view)
+![received_1749301019238872](https://github.com/user-attachments/assets/097ea7dc-0a33-439b-9d7b-25edc5354ad4)
 
 ## Demo
 Click on the following link to watch the demo video [🚀 View Demo].
