@@ -6,25 +6,15 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 
 # Implementation
 ## Models Layer:
-### Entities:
-The system's models are essential for representing database entities, ensuring smooth interaction with the database. Key models include:
+=== Entities: ===
 
-**User:**
-Represents users in the system with fields such as userId, name, email, balance, role, and password.
-Includes validation annotations to enforce security and data integrity (e.g., password strength, email format).
-**Item:**
-Represents items available for rent, including fields such as
- > 1. * * id, title, description, quantity, pricePerDay, availabilityStatus, and category.
-***
+* '''User:''' Represents users in the system with fields like: [[File:userId]], [[File:name]], [[File:email]], [[File:balance]], [[File:role]], and [[File:password]].
+* '''Item:''' Represents items available for rent with fields like: [[File:id]], [[File:title]], [[File:description]], [[File:quantity]], [[File:pricePerDay]], [[File:availabilityStatus]], and [[File:category]].
+* '''Rental:''' Represents a rental transaction with fields like: [[File:id]], [[File:item]], [[File:renter]], [[File:startDate]], [[File:endDate]], [[File:totalPrice]], and [[File:status]].
+* '''Commission:''' Tracks commissions generated from rental transactions.
+* '''Payment:''' Contains payment details such as: [[File:id]], [[File:rental]], [[File:amount]], [[File:paymentMethod]], [[File:status]], [[File:transactionId]], and [[File:deliveryFee]].
+* '''Shopping Cart:''' Represents the user's cart with fields like: [[File:id]], [[File:user]], [[File:item]], [[File:quantity]], [[File:startDate]], [[File:endDate]], and [[File:priceAtAddition]].
 
-**Rental:**
-Represents a rental transaction with fields like id, item, renter, startDate, endDate, totalPrice, and status (e.g., PENDING, CONFIRMED).
-**Commission:**
-Used to track the commission earned from rental transactions. Includes fields for id, rental, amount, and timestamps.
-**Payment:**
-Captures payment details such as id, rental, amount, paymentMethod, status, transactionId, and deliveryFee.
-**ShoppingCart:**
-Represents a user's cart and includes fields for id, user, item, quantity, startDate, endDate, and priceAtAddition.
 
 
 
