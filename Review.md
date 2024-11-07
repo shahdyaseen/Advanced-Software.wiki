@@ -1,4 +1,4 @@
-# Item Review 
+``# Item Review 
 
 The Review Management component allows users to add, edit, and delete reviews for rental items within the system. This component also includes functionality for aggregating review ratings, enabling users to view average ratings and review details associated with each rental item.
 
@@ -20,7 +20,6 @@ The ReviewRepository is a JPA repository that allows querying the database for r
 The ReviewController class defines the REST API endpoints and handles HTTP requests related to reviews.
 
 **Endpoint:** 
-* `PUT /reviews/add`: Adds a new review for a rental item
-  **Request Body** `ReviewResponseDto` containing `rentalId` `rating` `comment` 
-  **Response**  The created `Review` object with status `201 Created`, or an error message with status `400 Bad Request`
-
+* `PUT /reviews/add`: Adds a new review for a rental item> 
+  **Request Body** `ReviewResponseDto` containing `rentalId` `rating` `comment`>  
+  **Response**  The created `Review` object with status `201 Created`, or an error message with status `400 Bad Request`> 
