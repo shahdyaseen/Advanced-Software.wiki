@@ -1,14 +1,14 @@
-= Categories & Items Management =
+# Categories & Items Management 
 
 Welcome to the wiki for managing Categories and Items in the Rental system. This guide details all endpoints, services, and the functionality provided by the CategoryController and ItemController. Here, you’ll find what each endpoint does, the data models used, and the inner workings of handling categories and items.
 
-== Overview ==
+## Overview 
 
 The Categories and Items APIs manage entities in the Rental system, from CRUD operations to specialized searches and filtering. Each service and repository is designed to meet performance and scalability needs.
 
-== Category Management ==
+## Category Management 
 
-=== Get All Categories ===
+### Get All Categories 
 
 **Endpoint:** `GET /api/categories`
 
@@ -22,13 +22,13 @@ public ResponseEntity<List<Category>> getAllCategories() {
 }
 ```
 
-=== Search Categories by Name ===
+### Search Categories by Name 
 
 **Endpoint:** `GET /api/categories/search?name={categoryName}`
 
 Allows a search by category name. Ideal for finding categories with specific names (case-insensitive search).
 
-=== Create a Category ===
+### Create a Category 
 
 **Endpoint:** `POST /api/categories`
 
@@ -49,15 +49,15 @@ public ResponseEntity<Category> createCategory(@RequestBody Category category) {
 
 This snippet checks for category name uniqueness using `existsByName()`, handling conflicts gracefully.
 
-=== Update a Category ===
+### Update a Category 
 
 **Endpoint:** `PUT /api/categories/{id}`
 
 Updates an existing category by ID. Updates include name, description, and automatic updatedAt timestamp.
 
-== Item Management ==
+## Item Management 
 
-=== Get All Items ===
+### Get All Items 
 
 **Endpoint:** `GET /api/items`
 
@@ -71,7 +71,7 @@ public ResponseEntity<List<Item>> getAllItems() {
 }
 ```
 
-=== Create an Item ===
+### Create an Item 
 
 **Endpoint:** `POST /api/items`
 
@@ -90,11 +90,11 @@ public ResponseEntity<Item> createItem(@RequestBody ItemDto itemDto) {
 }
 ```
 
-== Additional Search Functionalities ==
+## Additional Search Functionalities 
 
 The following methods allow flexible item searching:
 
-=== Category and Title Search ===
+### Category and Title Search 
 
 **Endpoint:** `GET /api/items/category/{categoryId}/search?title={title}`
 
@@ -104,7 +104,7 @@ public List<Item> findItemsByCategoryAndTitle(Long categoryId, String title) {
 }
 ```
 
-=== Title and Price Range ===
+### Title and Price Range 
 
 **Endpoint:** `GET /api/items/search/title-price?title={title}&minPrice={min}&maxPrice={max}`
 
@@ -114,9 +114,9 @@ public List<Item> findByTitleAndPriceRange(String title, double minPrice, double
 }
 ```
 
-== Data Models ==
+## Data Models 
 
-=== Category Model ===
+### Category Model 
 
 Defines the structure for a category, with attributes and relationships.
 
@@ -131,7 +131,7 @@ public class Category {
 }
 ```
 
-=== Item Model ===
+### Item Model 
 
 The main item class, linked to categories, tracking essential details and statuses.
 
@@ -147,9 +147,9 @@ public class Item {
 }
 ```
 
-== Code Highlights & Explanations ==
+## Code Highlights & Explanations 
 
-=== Transactional Deletion ===
+### Transactional Deletion 
 
 Ensures consistency when deleting categories and related items:
 
@@ -162,7 +162,7 @@ public void deleteCategoryWithItems(Long categoryId) {
 }
 ```
 
-=== Recommendations Tracking ===
+### Recommendations Tracking 
 
 Here’s how user interactions are logged for recommendations:
 
@@ -173,7 +173,7 @@ public void logUserInteraction(Long userId, Long itemId) {
 }
 ```
 
-== Additional Notes ==
+## Additional Notes 
 
 * 🛠️ **Transactional Deletion:** We’ve added extra assurance to avoid accidental orphaning of data when deleting categories and their items.
 * 💡 **Smart Recommendations:** When searching, user interactions are recorded to offer better, tailored recommendations in the future.
