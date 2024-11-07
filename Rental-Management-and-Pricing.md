@@ -68,9 +68,6 @@ Represents user roles within the system
 Handles endpoints for confirming or rejecting rental requests.
 `/rentals/{rentalId}/confirm` for confirming rentals and `/rentals/{rentalId}/reject` for rejecting them with optional notes.
 
-
-![image](https://github.com/user-attachments/assets/18118b43-ba0a-4c7d-87d0-c15d130001dc)
-
 ### CommissionController
 Manages requests related to commissions, including retrieving all commissions and calculating the total commission amount.
 
@@ -95,18 +92,18 @@ Provides endpoints for generating financial reports within a specified date rang
 ## Service Layer
 The service layer handles the business logic of the system, ensuring the smooth operation of various components:
 
-RentalService:
-Responsible for managing rental operations, including confirming and rejecting rentals.
-Integrates with the NotificationService to send user notifications about rental status changes.
-PaymentService:
-Processes payments through different methods, verifies user balance, and updates financial records.
-Integrates with PaymentProcessors (e.g., CreditCardPaymentProcessor, PayPalPaymentProcessor) for method-specific processing.
-CommissionService:
-Calculates and saves commissions earned from rental transactions.
-NotificationService:
-Sends notifications via email and saves them in the database for tracking user communication.
-InvoiceService:
-Generates and saves invoices as PDF files for payment records.
+### RentalService
+* Responsible for managing rental operations, including confirming and rejecting rentals.
+* Integrates with the NotificationService to send user notifications about rental status changes.
+### PaymentService
+* Processes payments through different methods, verifies user balance, and updates financial records.
+* Integrates with PaymentProcessors (e.g., CreditCardPaymentProcessor, PayPalPaymentProcessor) for method-specific processing.
+### CommissionService
+* Calculates and saves commissions earned from rental transactions.
+### NotificationService:
+* Sends notifications via email and saves them in the database for tracking user communication.
+### InvoiceService:
+* Generates and saves invoices as PDF files for payment records.
 
 ## Repository Layer
 Repositories provide the data access layer and interact with the database:
