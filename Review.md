@@ -21,6 +21,6 @@ The ReviewController class defines the REST API endpoints and handles HTTP reque
 
 **Endpoint:** 
 * `PUT /reviews/add`: Adds a new review for a rental item
-  ### Request Body `ReviewResponseDto` containing `rentalId` `rating` `comment` 
-  ### Response  The created `Review` object with status `201 Created`, or an error message with status `400 Bad Request`
+  **Request Body** `ReviewResponseDto` containing `rentalId` `rating` `comment` 
+  **Response**  The created `Review` object with status `201 Created`, or an error message with status `400 Bad Request`
 
