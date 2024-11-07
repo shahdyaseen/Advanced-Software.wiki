@@ -108,15 +108,15 @@ The service layer handles the business logic of the system, ensuring the smooth 
 ## Repository Layer
 Repositories provide the data access layer and interact with the database:
 
-#### UserRepository:
+1. #### UserRepository:
 Manages User entities and provides methods for finding users by ID and role.
-#### ItemRepository:
+2. #### ItemRepository:
 Handles Item entities, including queries to find available items.
-#### RentalRepository:
+3. #### RentalRepository:
 Provides methods for querying Rental entities based on status and user interactions.
-#### PaymentRepository:
+4. #### PaymentRepository:
 Manages Payment entities and supports finding payments by transactionId.
-#### CommissionRepository:
+5. #### CommissionRepository:
 Provides access to Commission entities for CRUD operations.
 
 # Key Code Snippets
