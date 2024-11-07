@@ -8,6 +8,7 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 ## Models Layer:
 ### Entities:
 The system's models are essential for representing database entities, ensuring smooth interaction with the database. Key models include:
+
 **User:**
 Represents users in the system with fields such as userId, name, email, balance, role, and password.
 Includes validation annotations to enforce security and data integrity (e.g., password strength, email format).
