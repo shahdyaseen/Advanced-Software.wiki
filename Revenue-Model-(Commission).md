@@ -10,68 +10,69 @@ The Commission module is a core part of the revenue model for our rental system.
 * **Total Revenue Calculation:** Aggregates the total revenue from all commissions.
 
 # Implementation
-
 ## Controller Layer
-The RecommendationController manages API requests related to recommendations, including retrieval by user ID, item category, and item name.
+The CommissionController is responsible for handling incoming HTTP requests related to commission management. It provides endpoints for fetching, updating, deleting, and filtering commissions.
 
 ```java
-@GetMapping("/{userId}/combined")
-public ResponseEntity<List<Item>> getCombinedRecommendations(@PathVariable Long userId) {
-    List<Item> recommendedItems = recommendationService.getCombinedRecommendations(userId);
-    return ResponseEntity.ok(recommendedItems);
-} 
+@GetMapping("/total")
+public ResponseEntity<BigDecimal> getTotalCommission() {
+    BigDecimal totalCommission = commissionService.getTotalCommission();
+    return ResponseEntity.ok(totalCommission);
+}
 ```
-
 
 ## Service Layer
-The RecommendationService performs the core recommendation logic and interacts with the repository for data persistence.
+The CommissionService class encapsulates business logic for commissions, handling calculations, and persistence.
 
 ```java
-public List<Item> getRecommendationsForUser(Long userId) {
-    return recommendationRepository.findItemsByUserId(userId);
-} 
+public BigDecimal getTotalCommission() {
+    List<Commission> commissions = commissionRepository.findAll();
+    return commissions.stream()
+            .map(Commission::getAmount)
+            .reduce(BigDecimal.ZERO, BigDecimal::add);
+}
 ```
-
 ## Repository Layer
-The RecommendationRepository provides methods for querying recommendations based on user and item properties.
+The CommissionRepository interfaces with the database, providing methods to retrieve commission data, including date-based queries.
 
 ```java
-@Query("SELECT r.item FROM Recommendations r WHERE r.user.id = ?1")
-List<Item> findItemsByUserId(Long userId);
- ```
+List<Commission> findByCreatedAtBetween(LocalDateTime start, LocalDateTime end);
+```
 
 # Key Code Snippets
-## 1.Combined Recommendations Logic
-
-Combines category and name-based recommendations to suggest the best-matched items:
+## 1.Commission Calculation
+Calculates 10% commission based on rental amount:
 
 ```java
-public List<Item> getCombinedRecommendations(Long userId) {
-    List<Item> categoryRecommendations = getRecommendationsByCategory(userId);
-    List<Item> nameRecommendations = getRecommendationsByName(userId);
-    Set<Item> combined = new HashSet<>(categoryRecommendations);
-    combined.addAll(nameRecommendations);
-    return new ArrayList<>(combined);
-} 
+public Commission calculateAndSaveCommission(Rental rental) {
+    BigDecimal commissionRate = new BigDecimal("0.10");
+    BigDecimal commissionAmount = rental.getTotalPrice().multiply(commissionRate);
+
+    Commission commission = new Commission();
+    commission.setRental(rental);
+    commission.setAmount(commissionAmount);
+
+    return commissionRepository.save(commission);
+}
 ```
 
-## 2.Delete Recommendations by User
-
-Clears all recommendations for a specific user:
+## 2.Date Filtering for Reports
+Flexible date filter for generating commission reports within specified date ranges.
 
 ```java
-public void deleteRecommendationsForUser(Long userId) {
-    recommendationRepository.deleteByUser_UserId(userId);
+public List<Commission> getCommissionsByFlexibleDateRange(
+    Integer year, Integer month, Integer day, String start, String end) {
+    // Date range processing logic
+    ...
 }
- ```
+```
 
 # Usage Instructions
-* **Fetch User Recommendations**: Send a GET request to `/api/recommendations/user/{userId}` to get recommendations for a user.
+* **Retrieve Total Revenue**: Send a GET request to `/api/commissions/total` to get the aggregated revenue.
 
-* **Delete All Recommendations**: Use the DELETE request on `/api/recommendations` to clear all recommendations from the system.
-
+* **Update a Commission**: Use a PUT request on `/api/commissions/{id}` to update the commission record.
 
 # Error Handling and Exceptions
-* **RecommendationNotFoundException**: Raised when a recommendation record is not found for a specified user.
+* **CommissionNotFoundException**: Thrown when a commission record with the specified ID is not found.
 
-* **InvalidUserInputException**: Thrown if an invalid user ID or other parameters are provided.
+* **DateRangeException**: Thrown when invalid date inputs are provided for filtering commissions.
