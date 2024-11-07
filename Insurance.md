@@ -1,26 +1,26 @@
 ##  Overview
-
+This feature helps in securing products from damage and destruction and preserving the rights of their original owner by contracting with insurance companies to guarantee their repair when damaged.
 
 ##  Models
 
 
-### deliveries:
+### InsuranceClaim:
 * **Attributes**
 * `id` unique identifier.
-* `rental_id,delivery_address,delivery_date,delivery_status,delivery_fee,estimated_delivery_time`
+* `insurancePolicy,amountClaimed,status,description,created_at,updated_at`
 
-###  delivery_reviews:
+###  InsurancePolicy:
 * **Attributes**
 * `id` unique identifier.
-* `delivery_id,rating,comment,createdAt`
+* `rental_id,policyNumber,coverageAmount,premium,provider,status,createdAt,updatedAt`
 
 ##  Repositories
-* `DeliveryRepository`
-Provides CRUD operations for Delivery.
+* `InsuranceClaimRepository`
+Provides CRUD operations for Insurance Claim.
 
 
-* `DeliveryReviewRepository`
-Provides CRUD operations for Delivery Review.
+* `InsurancePolicyRepository`
+Provides CRUD operations for Insurance Policy.
 
 ##  Services
 ###  DeliveryService
