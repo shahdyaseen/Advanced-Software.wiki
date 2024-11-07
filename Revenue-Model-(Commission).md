@@ -1,7 +1,7 @@
 # Revenue Model (Commission)
 
 ## Overview
-The Commission module is a core part of the revenue model for our rental system. It calculates and manages commission fees generated from rentals. The commission module provides key functionalities such as calculating commission, filtering by date, and updating commission records.
+The Commission module is a core part of the revenue model for our rental system. It calculates and manages commission fees generated from rentals. The commission is automatically calculated as a percentage of the total rental amount once the user completes the payment. This process is handled in the `PaymentService` and then recorded in the commission table for further reporting and analysis.
 
 ## Features
 * **Commission Calculation:** Calculates a 10% commission on the total rental amount.
@@ -41,7 +41,7 @@ List<Commission> findByCreatedAtBetween(LocalDateTime start, LocalDateTime end);
 
 # Key Code Snippets
 ## 1.Commission Calculation
-Calculates 10% commission based on rental amount:
+Calculates a 10% commission based on the total rental amount when payment is processed:
 
 ```java
 public Commission calculateAndSaveCommission(Rental rental) {
