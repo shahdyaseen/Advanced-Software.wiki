@@ -6,6 +6,7 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 
 # Implementation
 ## Models Layer:
+**_> ### Entities:_**
 ### User:
 Represents users in the system
 
@@ -24,17 +25,17 @@ Represents a rental transaction
 * `renter forigen key
 * `startDate`, `endDate`, `totalPrice`
 * `status` Enumeration (e.g., PENDING, CONFIRMED).
-Commission:
+### Commission:
 Used to track the commission earned from rental transactions. 
 * `id` unique identifier.
 * `rentel` forigen key
 * `amount`, `timestamps`.
-Payment:
+### Payment:
 Captures payment details  
 * `id` unique identifier.
 * `rentel` forigen key
 * `amount`, `paymentMethod`, `status`, `transactionId`, `deliveryFee`.
-ShoppingCart:
+### ShoppingCart:
 Represents a user's cart and includes fields
 * `id` unique identifier.
 * `user` forigen key
@@ -42,19 +43,22 @@ Represents a user's cart and includes fields
 * `quantity`, `startDate`, `endDate`, `priceAtAddition`.
 
 
-###Enums:
-Enums define specific, controlled values used across the system:
-
-RentalStatus:
-Defines possible states of a rental (e.g., PENDING, CONFIRMED, COMPLETED, REJECTED).
-PaymentMethod:
-Enumerates available payment methods such as CREDIT_CARD, PAYPAL, STRIPE, BANK_TRANSFER.
-PaymentStatus:
-Indicates the status of a payment (e.g., PENDING, COMPLETED, PARTIALLY_PAID).
-AvailabilityStatus:
-Used to indicate if an item is AVAILABLE, UNAVAILABLE, or RESERVED.
-Role:
-Represents user roles within the system (e.g., ADMIN, USER).
+**_> ### Enums:_**
+### RentalStatus:
+Defines possible states of a rental 
+ `PENDING`, `CONFIRMED`, `COMPLETED`, `REJECTED`
+### PaymentMethod:
+Enumerates available payment methods 
+* `CREDIT_CARD`, `PAYPAL`, `STRIPE`, `BANK_TRANSFER`.
+### PaymentStatus:
+Indicates the status of a payment 
+* `PENDING`, `COMPLETED`, `PARTIALLY_PAID`
+### AvailabilityStatus:
+Used to indicate if an item is
+* `AVAILABLE`, `UNAVAILABLE`, or `RESERVED`.
+### Role:
+Represents user roles within the system
+* `ADMIN`, `USER`.
 
 ## Controller Layer
 RentalController:
