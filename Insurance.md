@@ -61,7 +61,7 @@ Provides CRUD operations for Insurance Policy.
  * **PUT**`/api/claims/COMPANY/{id}/status`: update Claim Status by Id.
 
 
-### DeliveryReviewController
+### InsurancePolicyController
 * Endpoints
  * **POST**`/api/policies/USER/createPolicy`: Creates a new Policy.
  * **GET**`/api/policies/ADMIN/getAllPolicies`: get all Policies .
