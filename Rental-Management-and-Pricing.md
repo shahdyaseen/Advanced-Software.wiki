@@ -43,7 +43,7 @@ Represents a user's cart and includes fields
 * `quantity`, `startDate`, `endDate`, `priceAtAddition`.
 
 
-**_> ### Enums:_**
+> **_ ### Enumes:_**
 ### RentalStatus:
 Defines possible states of a rental 
  `PENDING`, `CONFIRMED`, `COMPLETED`, `REJECTED`
