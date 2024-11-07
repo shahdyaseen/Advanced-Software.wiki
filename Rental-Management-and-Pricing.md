@@ -6,14 +6,48 @@ The Rental Management and Pricing system is designed to facilitate seamless oper
 
 # Implementation
 ## Models Layer:
-=== Entities: ===
+###Enums:
 
-* '''User:''' Represents users in the system with fields like: [[File:userId]], [[File:name]], [[File:email]], [[File:balance]], [[File:role]], and [[File:password]].
-* '''Item:''' Represents items available for rent with fields like: [[File:id]], [[File:title]], [[File:description]], [[File:quantity]], [[File:pricePerDay]], [[File:availabilityStatus]], and [[File:category]].
-* '''Rental:''' Represents a rental transaction with fields like: [[File:id]], [[File:item]], [[File:renter]], [[File:startDate]], [[File:endDate]], [[File:totalPrice]], and [[File:status]].
-* '''Commission:''' Tracks commissions generated from rental transactions.
-* '''Payment:''' Contains payment details such as: [[File:id]], [[File:rental]], [[File:amount]], [[File:paymentMethod]], [[File:status]], [[File:transactionId]], and [[File:deliveryFee]].
-* '''Shopping Cart:''' Represents the user's cart with fields like: [[File:id]], [[File:user]], [[File:item]], [[File:quantity]], [[File:startDate]], [[File:endDate]], and [[File:priceAtAddition]].
+* '''User:''' 
+ [[userId]]
+ [[name]]
+ [[email]]
+ [[balance]]
+ [[role]]
+ [[password]]
+* '''Item:''' 
+ [[id]]
+ [[title]]
+ [[description]]
+ [quantity]]
+ [[pricePerDay]]
+ [[availabilityStatus]]
+ [[category]]
+* '''Rental:''' 
+ [[id]]
+ [[item]]
+ [[renter]]
+ [[startDate]]
+ [[endDate]]
+ [[totalPrice]]
+ [[status]]
+* '''Commission:''' 
+* '''Payment:''' 
+ [[id]
+ [[rental]] 
+ [[amount]]
+ [[paymentMethod]]
+ [[status]]
+ [[transactionId]]  
+ [[deliveryFee]]
+* '''Shopping Cart:''' 
+ [[id]]
+ [[user]]
+ [[item]]
+ [[quantity]]
+ [[startDate]]
+ [[endDate]]
+ [[priceAtAddition]]
 
 
 
